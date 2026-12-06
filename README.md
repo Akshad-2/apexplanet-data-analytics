@@ -1,62 +1,103 @@
-\# ApexPlanet Data Analytics Internship
+# ApexPlanet Data Analytics Internship
 
+## Project Overview
 
+This repository contains my work for the ApexPlanet 30-Day Data Analytics Internship. The project focuses on data cleaning, exploratory data analysis (EDA), statistical summaries and data visualization using Python.
 
-\## Project Overview
+## Task 1: Foundation and Exploratory Data Analysis
 
-This repository contains my work for the ApexPlanet 30-Day Data Analytics Internship.
+**Status: Completed**
 
+### 1. Environment Setup
 
+- Python
+- Jupyter Notebook
+- GitHub
 
-\## Task 1: Foundation \& Exploratory Data Analysis
+### 2. Python Libraries Used
 
+- Pandas
+- Matplotlib
+- Seaborn
 
+### 3. Dataset
 
-\### Environment Setup
+**Dataset Name:** Superstore Sales Dataset
 
-\- Python
+**Original Dataset:** `data/superstore.csv`
 
-\- Jupyter Notebook
+- Original records: 9,994
+- Number of columns: 13
 
-\- GitHub
+### 4. Data Cleaning
 
+The following operations were performed:
 
+- Loaded the dataset into a Pandas DataFrame.
+- Checked missing values.
+- Identified and removed 17 duplicate rows.
+- Corrected data types of categorical columns.
+- Converted Postal Code into a text data type.
+- Detected outliers using the IQR method.
+- Inspected extreme values and retained plausible business transactions.
+- Saved the cleaned dataset separately.
 
-\### Python Libraries
+**Final cleaned dataset:**
+- Records: 9,977
+- Columns: 13
+- Missing values: 0
+- Remaining duplicate rows: 0
 
-\- Pandas
+**Cleaned file:** `data/superstore_cleaned.csv`
 
-\- NumPy
+### 5. Exploratory Data Analysis (EDA)
 
-\- Matplotlib
+The following analysis was performed:
 
-\- Seaborn
+- Dataset information and statistical summary.
+- Histograms and boxplots.
+- Categorical bar charts.
+- Correlation heatmap.
+- Five key business insights.
 
-\- Plotly
+A date-based line chart was not applicable because the selected dataset version does not contain a date column.
 
-\- SQLAlchemy
+### 6. Key Findings
 
+- Average sales: $230.15.
+- Average profit: $28.69.
+- Consumer segment had the highest record count.
+- Office Supplies was the most frequently occurring product category.
+- Sales and Profit correlation: 0.479.
+- Discount and Profit correlation: -0.220.
 
+### 7. Project Structure
 
-\### Dataset
+```text
+apexplanet-data-analytics/
+│
+├── data/
+│   ├── superstore.csv
+│   └── superstore_cleaned.csv
+│
+├── notebooks/
+│   └── Task_1_Data_Cleaning.ipynb
+│
+├── scripts/
+├── reports/
+├── dashboards/
+└── README.md
+```
 
-Superstore Sales Dataset
+### 8. Project Deliverables
 
+- Cleaned Superstore dataset.
+- Jupyter Notebook containing data cleaning and EDA.
+- Statistical summaries and visualizations.
+- Five documented business insights.
 
+## Author
 
-\### Project Structure
+Akshad Ganvir
 
-\- `data/` – Dataset files
-
-\- `notebooks/` – Jupyter notebooks
-
-\- `scripts/` – Python scripts
-
-\- `reports/` – Analysis reports
-
-\- `dashboards/` – Dashboard files
-
-
-
-\*\*Status:\*\* Environment setup in progress.
-
+GitHub: https://github.com/Akshad-2
