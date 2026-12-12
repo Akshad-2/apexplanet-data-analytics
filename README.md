@@ -96,6 +96,64 @@ apexplanet-data-analytics/
 - Statistical summaries and visualizations.
 - Five documented business insights.
 
+## Task 2: SQL for Data Extraction
+
+**Status: GitHub task deliverables uploaded**
+
+### 1. Database Setup
+- Database: SQLite
+- Database file: `data/superstore.db`
+- Table name: `superstore`
+- Records imported: 9,977
+- Database connection: SQLAlchemy
+
+### 2. SQL Fundamentals
+Practised:
+- SELECT
+- WHERE
+- ORDER BY
+- LIMIT
+- GROUP BY
+- HAVING
+- INNER JOIN
+
+### 3. Advanced SQL
+Implemented:
+- Subqueries
+- Common Table Expressions (CTEs)
+- ROW_NUMBER()
+- RANK()
+- LAG()
+- LEAD()
+- SQL Views
+
+### 4. Python and SQL Integration
+- Connected Python to SQLite using SQLAlchemy.
+- Executed SQL queries using pandas.read_sql().
+- Created a reusable database utility script.
+- Retrieved and analysed database records using Python.
+
+### 5. Business Questions
+Created SQL queries to analyse:
+- Overall sales and profit.
+- Top-selling sub-categories.
+- Category performance.
+- Regional performance.
+- Customer segment performance.
+- Top-performing states.
+- Shipping mode performance.
+- Loss-making sub-categories.
+- Discount and profitability relationships.
+- Top-performing cities.
+
+**Dataset limitation:** The selected dataset does not contain Order Date, Customer ID or individual Product Name columns. Business questions were therefore adapted to the available fields.
+
+### 6. Task 2 Deliverables
+- `data/superstore.db`
+- `task2_queries.sql`
+- `scripts/db_utils.py`
+- `notebooks/Task_2_SQL_Analysis.ipynb`
+  
 ## Author
 
 Akshad Ganvir
