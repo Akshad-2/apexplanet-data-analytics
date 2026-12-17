@@ -248,9 +248,9 @@ Developed an interactive Superstore Sales Executive Dashboard using Microsoft Po
 
 ### Dashboard Preview
 
-![Superstore Sales Power BI Dashboard](dashboards/Dashboard_Screenshot.png)
+![Superstore Sales Power BI Dashboard](dashboards/Dashboard_Screenshot)
 
-[Download Power BI Dashboard](dashboards/PowerBI_Dashboard.pbix)
+[Download Power BI Dashboard](dashboards/PowerBI_dashboard.pbix)
   
 ## Author
 
