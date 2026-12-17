@@ -153,6 +153,100 @@ Created SQL queries to analyse:
 - `task2_queries.sql`
 - `scripts/db_utils.py`
 - `notebooks/Task_2_SQL_Analysis.ipynb`
+
+## Task 3: Data Visualization & Dashboard Development
+
+### 1. Project Overview
+
+Task 3 focuses on transforming the cleaned Superstore Sales dataset into meaningful visual insights using Python visualization libraries and Microsoft Power BI.
+
+The objective was to explore sales and profitability patterns, create interactive visualizations, and develop an executive dashboard to support data-driven business analysis.
+
+### 2. Tools and Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly
+- Microsoft Power BI
+- Jupyter Notebook
+
+### 3. Dataset
+
+- Dataset: Superstore Sales
+- Source file: `data/superstore_cleaned.csv`
+- Total records: 9,977
+- Total columns: 13
+- Missing values: 0
+
+The dataset includes sales, profit, quantity, discount, category, sub-category, region, segment, state and shipping information.
+
+**Dataset limitation:** The selected dataset does not contain an Order Date, Order ID, Customer ID or individual Product Name column. Therefore, time-series trends, unique order counts and customer-level analysis were not included.
+
+### 4. Python Data Visualizations
+
+Created 10 visualizations using three Python visualization libraries.
+
+**Matplotlib:**
+- Sales by Category
+- Profit by Region
+- Sales vs Profit
+- Sales Distribution
+
+**Seaborn:**
+- Correlation Heatmap
+- Sales Distribution by Category (Boxplot)
+- Pairplot
+
+**Plotly:**
+- Interactive Sales by Category
+- Interactive Profit by Region
+- Interactive Sales vs Profit
+
+### 5. Power BI Executive Dashboard
+
+Developed an interactive Superstore Sales Executive Dashboard using Microsoft Power BI.
+
+**Key Performance Indicators (KPIs):**
+- Total Sales
+- Total Profit
+- Total Quantity
+- Profit Margin
+- Total Records
+
+**Dashboard visualizations:**
+- Sales by Category
+- Profit by Region
+- Sales by Sub-Category
+- Profit by Segment
+- Sales vs Profit
+- Sales by State
+
+**Interactive filters:**
+- Region
+- Category
+- Segment
+- Ship Mode
+
+### 6. Project Deliverables
+
+- `notebooks/Task_3_Data_Visualization.ipynb`
+- `dashboards/PowerBI_Dashboard.pbix`
+- `dashboards/Dashboard_Screenshot.png`
+- Python visualization PNG files
+- Interactive Plotly HTML files
+
+### 7. Learning Outcomes
+
+- Practised data visualization using Matplotlib and Seaborn.
+- Developed interactive charts using Plotly.
+- Learned to create KPI measures in Power BI using DAX.
+- Designed an interactive executive dashboard.
+- Improved the ability to communicate business information through visual analytics.
+
+  
   
 ## Author
 
