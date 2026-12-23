@@ -251,7 +251,125 @@ Developed an interactive Superstore Sales Executive Dashboard using Microsoft Po
 ![Superstore Sales Power BI Dashboard](dashboards/Dashboard_Screenshot.png)
 
 [Download Power BI Dashboard](dashboards/PowerBI_dashboard.pbix)
-  
+
+## Task 4: Advanced Analytics (Basic)
+
+### 1. Project Overview
+
+Applied statistical analysis, unsupervised machine learning
+and predictive modelling to the Superstore Sales dataset.
+
+### 2. Tools and Technologies
+
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- SciPy
+- Scikit-learn
+- Jupyter Notebook
+
+### 3. Statistical Analysis
+
+Performed descriptive statistical analysis using:
+- Mean, Median and Mode
+- Standard Deviation
+- Skewness
+
+Hypothesis Testing:
+- Welch's Independent Samples T-Test
+- Chi-Square Test of Independence
+- Cramer's V
+
+Key Results:
+
+| Analysis | Result |
+|---|---:|
+| T-test p-value | 0.3906 |
+| Chi-square p-value | 0.8039 |
+| Cramer's V | 0.009 |
+| 95% CI for mean Profit | 24.09–33.29 |
+| 95% CI for group mean difference | -15.25–5.96 |
+
+### 4. K-Means Clustering
+
+Clustering features:
+- Sales
+- Quantity
+- Discount
+
+Techniques:
+- StandardScaler
+- Elbow Method
+- K-Means
+- Principal Component Analysis (PCA)
+
+Selected clusters: 4
+
+| Cluster | Records | Percentage |
+|---|---:|---:|
+| 0 | 6,084 | 60.98% |
+| 1 | 951 | 9.53% |
+| 2 | 2,410 | 24.16% |
+| 3 | 532 | 5.33% |
+
+PCA explained variance: 75.90%
+
+Note: The dataset does not contain Customer ID.
+Therefore, clustering represents transaction-record
+segmentation rather than unique customer segmentation.
+
+### 5. Predictive Modelling
+
+Algorithm: Linear Regression
+
+Target Variable: Profit
+
+Train-Test Split: 80:20
+
+| Evaluation Metric | Result |
+|---|---:|
+| R² Score | 0.2352 |
+| MAE | 60.47 |
+| RMSE | 241.40 |
+
+Top Three Features (Permutation Importance):
+1. Sales
+2. Sub-Category
+3. Discount
+
+The model provides a baseline for profit prediction,
+although its predictive performance is limited.
+
+### 6. Business Recommendations
+
+- Review high-discount loss-making transactions.
+- Investigate high-value transactions.
+- Monitor product sub-category profitability.
+- Evaluate discount strategies.
+- Explore additional features to improve predictive performance.
+
+### 7. Project Deliverables
+
+- Task_4_Advanced_Analytics.ipynb
+- Task_4_Elbow_Method.png
+- Task_4_PCA_Clustering.png
+- Task_4_Actual_vs_Predicted.png
+- Task_4_Residual_Distribution.png
+- Task_4_Cluster_Profile.csv
+- Task_4_Feature_Importance.csv
+- Task_4_Predictions.csv
+
+### 8. Learning Outcomes
+
+- Statistical hypothesis testing
+- Confidence interval analysis
+- K-Means clustering
+- PCA dimensionality reduction
+- Linear Regression
+- Model evaluation
+- Permutation feature importance
+- Business insights and recommendations
+
 ## Author
 
 Akshad Ganvir
