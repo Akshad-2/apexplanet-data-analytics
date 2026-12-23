@@ -1,0 +1,5 @@
+Cluster,Transaction_Count,Average_Sales,Median_Sales,Average_Quantity,Average_Discount,Average_Profit,Median_Profit
+0,6084,121.57,43.18,2.54,0.1,19.11,7.47
+1,951,72.04,14.3,3.83,0.69,-63.96,-13.55
+2,2410,182.06,85.6,6.49,0.09,32.34,17.99
+3,532,1972.34,1418.71,5.85,0.14,287.36,242.86
